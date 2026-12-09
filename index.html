@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniela Martuccelli García · Sociología, datos y desarrollo</title>
+<meta name="description" content="Socióloga. Proyectos de desarrollo, humanidades digitales y academia.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23E5322D'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-weight='700' font-size='21' text-anchor='middle' fill='%23fff'%3ED%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="vendor/fonts.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#inicio" data-en="Skip to content">Saltar al contenido</a>
+
+<header class="top">
+  <a class="brand" href="#inicio" data-home>Dani<i>.</i></a>
+  <nav id="menu" aria-label="Ejes">
+    <a href="#proyectos" data-open="proyectos"><small>01</small><span data-en="Development projects">Proyectos de desarrollo</span></a>
+    <a href="#humanidades" data-open="humanidades"><small>02</small><span data-en="Digital humanities">Humanidades digitales</span></a>
+    <a href="#academia" data-open="academia"><small>03</small><span data-en="Academia">Academia</span></a>
+  </nav>
+  <div class="ctl">
+    <span class="lang"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button></span>
+    <button type="button" class="burger" aria-label="Menú" aria-controls="menu" aria-expanded="false">Menú</button>
+  </div>
+</header>
+
+<!-- ============ INICIO ============ -->
+<main id="inicio">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="kicker" data-en="Lima, Peru">Lima, Perú</p>
+      <h1>Daniela<br>Martuccelli García</h1>
+      <p class="lead" data-en="Sociologist (PUCP, Excellence Award). I work on development projects, digital humanities and academic research.">Socióloga PUCP, Premio a la Excelencia. Trabajo en proyectos de desarrollo, humanidades digitales e investigación académica.</p>
+      <p class="now" data-en="<b>Now:</b> FAO Peru · Khipus Project (Universidad del Pacífico) · Young researcher, SEPIA · Research Assistant, York University"><b>Ahora:</b> FAO Perú · Proyecto Khipus (Universidad del Pacífico) · Investigadora joven, SEPIA · Research Assistant, York University</p>
+    </div>
+    <div class="collage">
+      <figure class="big"><img src="img/hoy-discurso.jpg" alt="Daniela dando un discurso"><figcaption data-en="Speeches">Discursos</figcaption></figure>
+      <figure><img src="img/linkedin/tesis-1.jpg" alt="Daniela con su tesis, en campo"><figcaption data-en="With my thesis, in the field">Con mi tesis, en campo</figcaption></figure>
+      <figure><img src="img/fotos/premio-discurso.jpg" alt="Discurso en el Premio a la Excelencia"><figcaption data-en="Excellence Award speech">Discurso en el Premio a la Excelencia</figcaption></figure>
+    </div>
+  </div>
+  <div class="wrap"><ul class="nums" id="nums"></ul></div>
+</section>
+
+<section class="sec" id="ejes">
+  <div class="wrap">
+    <p class="kicker" data-en="Three axes">Tres ejes</p>
+    <div class="ejes">
+      <a class="eje" href="#proyectos" data-open="proyectos">
+        <img src="img/fotos/fao-dia.jpg" alt="">
+        <small>01</small><h3 data-en="Development projects">Proyectos de desarrollo</h3>
+        <p data-en="FAO, CliO and social impact.">FAO, CliO e impacto social.</p><span class="more" data-en="Open →">Abrir →</span>
+      </a>
+      <a class="eje" href="#humanidades" data-open="humanidades">
+        <img src="img/3d-elefante.jpg" alt="">
+        <small>02</small><h3 data-en="Digital humanities">Humanidades digitales</h3>
+        <p data-en="Khipus in 3D and code.">Khipus en 3D y código.</p><span class="more" data-en="Open →">Abrir →</span>
+      </a>
+      <a class="eje" href="#academia" data-open="academia">
+        <img src="img/hoy-estatua.jpg" alt="" style="object-position:50% 30%">
+        <small>03</small><h3 data-en="Academia">Academia</h3>
+        <p data-en="Thesis, research, publications and debate.">Tesis, investigación, publicaciones y debate.</p><span class="more" data-en="Open →">Abrir →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="quien">
+  <div class="wrap two">
+    <div>
+      <h2 data-en="About me">Quién soy</h2>
+    </div>
+    <div>
+      <p class="profile" data-en="I specialise in monitoring, evaluation and baseline studies for development projects: mixed methods, from the interview to the index.">Me especializo en monitoreo, evaluación y líneas de base para proyectos de desarrollo: métodos mixtos, de la entrevista al índice.</p>
+      <p class="plain"><b data-en="Tools">Herramientas</b> · R · Python · Stata · SQL · QGIS · Power BI · Atlas.ti · Excel · Survey Solutions · Blender · MongoDB</p>
+      <p class="plain"><b data-en="Languages">Idiomas</b> · <span data-en="Spanish C2 · English C1 · French B1">Español C2 · inglés C1 · francés B1</span></p>
+      <p class="plain"><b data-en="I have worked with">He trabajado con</b></p>
+      <div class="logos"><span class="logo" data-logo="fao">FAO</span><span class="logo" data-logo="clio">CliO Consulting</span><span class="logo" data-logo="up">Universidad del Pacífico</span><span class="logo" data-logo="york">York University</span><span class="logo" data-logo="wcs">WCS</span><span class="logo" data-logo="pucp">PUCP</span></div>
+      <div class="qs">
+        <details class="q curio">
+          <summary><span data-en="And outside work?">¿Y fuera del trabajo?</span></summary>
+          <div class="q-body">
+            <ol class="facts" id="facts"></ol>
+            <div class="ph-row two-ph">
+              <figure class="zoom"><img src="img/hoy-standup.jpg" alt="Daniela en el escenario con un micrófono"><figcaption>Stand-up</figcaption></figure>
+              <figure class="zoom"><img src="img/hoy-canto.jpg" alt="Daniela cantando" style="object-position:50% 25%"><figcaption data-en="Singing · DACU PUCP">Canto · DACU PUCP</figcaption></figure>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contacto">
+  <div class="wrap">
+    <h2 data-en="Let's talk">Hablemos</h2>
+    <p class="links-big">
+      <a class="lnk" href="mailto:danimartuccelli@gmail.com">danimartuccelli@gmail.com</a>
+      <a class="lnk" href="https://www.linkedin.com/in/daniela-martuccelli-garc%C3%ADa-b24080227/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="lnk" href="files/CV-Daniela-Martuccelli-ES.pdf" download data-en="CV (Spanish)">CV en español</a>
+      <a class="lnk" href="files/CV-Daniela-Martuccelli-EN.pdf" download data-en="CV (English)">CV en inglés</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<!-- ============ VENTANA 01 ============ -->
+<section class="win" id="proyectos" aria-labelledby="h-proyectos" tabindex="-1">
+  <div class="wrap">
+    <a class="back" href="#inicio" data-close data-en="← Home">← Inicio</a>
+    <p class="kicker"><span class="num-k">01</span> <span data-en="Development projects">Proyectos de desarrollo</span></p>
+    <h2 id="h-proyectos" data-en="Evaluate, manage, analyse">Evaluar, gestionar, analizar</h2>
+    <p class="sub" data-en="International organisations, consulting and social projects.">Organismos internacionales, consultoría y proyectos sociales.</p>
+
+    <article class="entry">
+      <time data-en="Oct 2026 – today">Oct 2026 – hoy</time>
+      <h3>FAO Perú · Una Vida Mejor</h3>
+      <p data-en="Support to the project portfolio of the «Better Life» area. These are the topics I work on:">Apoyo a la cartera de proyectos del área «Una Vida Mejor». Estos son los temas en los que trabajo:</p>
+      <div class="qs" id="fao-list"></div>
+      <h4 class="mini-h" data-en="Events">Eventos</h4>
+      <ul class="events">
+        <li><span class="when" data-en="October 2026">Octubre 2026</span><b data-en="World Food Day">Día Mundial de la Alimentación</b> — <span data-en="Prepared the presentation on rural women for a panel at MIDAGRI (Ministry of Agrarian Development).">preparé la presentación sobre mujeres rurales para un panel en el MIDAGRI.</span></li>
+        <li><span class="when" data-en="26–27 October 2026">26 y 27 de octubre 2026</span><b data-en="III Peruvian Impact Investment Summit">III Cumbre Peruana de Inversión de Impacto</b> — <span data-en="Supported FAO’s presentation on bioeconomy and organised its networking: mapping of organisations, people and partnerships.">apoyé la presentación de FAO sobre bioeconomía y organicé el networking: mapeo de organizaciones, personas y alianzas.</span></li>
+      </ul>
+      <div class="ph-row fao-row"><figure class="opt zoom"><img data-src="img/linkedin/fao-1.jpg" alt="Primer mes en FAO" style="object-position:50% 68%"><figcaption data-en="First month at FAO">Primer mes en FAO</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/fao-dia.jpg" alt="Día Mundial de la Alimentación"><figcaption data-en="World Food Day">Día Mundial de la Alimentación</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/fao-cumbre.jpg" alt="Cumbre de Inversión de Impacto"><figcaption data-en="Impact Investment Summit">Cumbre de Inversión de Impacto</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/fao-4.jpg" alt="FAO Perú"><figcaption data-en="FAO Peru">FAO Perú</figcaption></figure></div>
+    </article>
+
+    <article class="entry">
+      <time data-en="Apr 2025 – Oct 2026">Abr 2025 – Oct 2026</time>
+      <h3>CliO Consulting</h3>
+      <p data-en="Consultant analyst: 13 consultancies in 9 countries. Lead analyst in four; led the quantitative production of one more.">Consultora analista: 13 consultorías en 9 países. Analista líder en cuatro y a cargo de la producción cuantitativa de otra.</p>
+      <p class="plain">R · Stata · Python · KoboToolbox · QGIS · Power BI · Atlas.ti · SQL · Excel</p>
+      <div class="ph-row"><figure class="opt zoom"><img data-src="img/fotos/unesco.jpg" alt="Horizontes Amazonía (UNESCO)"><figcaption data-en="Amazon Horizons (UNESCO)">Horizontes Amazonía (UNESCO)</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/nuevasreglas.jpg" alt="Presentando Nuevas Reglas" style="object-position:50% 25%"><figcaption data-en="Presenting New Rules">Presentando Nuevas Reglas</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/nuevasreglas-equipo.jpg" alt="Nuevas Reglas · Plan International"><figcaption data-en="New Rules · Plan International">Nuevas Reglas · Plan International</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/clio-campo.jpg" alt="En campo con CliO"><figcaption data-en="Fieldwork with CliO">En campo con CliO</figcaption></figure></div>
+      <div class="qs">
+        <details class="q curio"><summary><span data-en="What happens behind the scenes of a consultancy?">¿Qué pasa tras bambalinas en una consultoría?</span></summary>
+          <div class="q-body"><p data-en="Surveys digitised in KoboToolbox, training of enumerators and local supervisors, results workshops with clients, and deliverables and meetings in English.">Digitalicé encuestas en KoboToolbox, capacité a encuestadores y supervisores locales, hice talleres de resultados con clientes y trabajé productos y reuniones en inglés.</p>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=KoboToolbox+encuestas+en+campo' target='_blank' rel='noopener'>KoboToolbox ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=KoboToolbox+encuestas+en+campo" target="_blank" rel="noopener">KoboToolbox ↗</a></p></div>
+        </details>
+      </div>
+    </article>
+
+    <h3 class="h-block" data-en="Project cycle">Ciclo de proyecto</h3>
+    <p class="sub" data-en="Open a stage to see where I took part.">Abre una etapa para ver dónde participé.</p>
+    <div class="qs" id="cycle"></div>
+
+    <h3 class="h-block" data-en="Geographic reach">Alcance geográfico</h3>
+    <p class="sub" data-en="Black: in person, in Peru. Red: countries I worked on remotely, from Lima. Tap a country to see its projects.">En negro, presencial en Perú. En rojo, países donde trabajé a distancia, desde Lima. Toca un país para ver sus proyectos.</p>
+    <div class="map-wrap"><div id="mapa" aria-label="Mapa de países"></div></div>
+    <div class="picked" id="picked" aria-live="polite"></div>
+    <div class="qs" id="projects"></div>
+
+    <h3 class="h-block" data-en="Social impact">Impacto social</h3>
+    <div class="ph-row"><figure class="opt zoom"><img data-src="img/fotos/tuvoz.jpg" alt="Tu voz para el mundo"><figcaption>Tu voz para el mundo</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/lima2019.jpg" alt="Voluntaria en Lima 2019"><figcaption data-en="Volunteer at Lima 2019">Voluntaria en Lima 2019</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/vacunaton.jpg" alt="Voluntaria en la vacunación"><figcaption data-en="Vaccination drive volunteer">Voluntaria en la vacunación</figcaption></figure></div>
+    <div class="qs">
+      <details class="q" name="soc"><summary><span class="when">2019 · 2021 – 2022</span><span data-en="Lima 2019 and vaccination drive">Lima 2019 y vacunación</span></summary>
+        <div class="q-body"><p data-en="Volunteer at the Lima 2019 Pan American Games and at the Parque de la Exposición vaccination site.">Voluntaria en los Juegos Panamericanos Lima 2019 y en el vacunatorio del Parque de la Exposición.</p></div></details>
+      <details class="q" name="soc"><summary><span class="when">2022 – 2023</span>Tu voz para el mundo</summary>
+        <div class="q-body"><p data-en="I led leadership, debate and public speaking workshops with about 30 teenage and adult women, with Fe y Alegría 65, the 30 de Octubre settlement and the NGO Ubuntu. Funded by Peace First and Irradia Red.">Dirigí talleres de liderazgo, debate y oratoria con unas 30 mujeres adolescentes y adultas, con Fe y Alegría 65, el AH 30 de Octubre y la ONG Ubuntu. Financiado por Peace First e Irradia Red.</p>
+        <p class="small" data-en="What I changed my mind about: I started too theoretical; shorter, hands-on sessions work better.">Lo que aprendí: empecé demasiado teórica; funcionan mejor las sesiones cortas y prácticas.</p></div></details>
+      <details class="q" name="soc"><summary><span class="when">2022 – 2023</span><span data-en="Soup kitchens · PUCP Pastoral Center">Ollas comunes · Centro de Asesoría Pastoral PUCP</span></summary>
+        <div class="q-body"><p data-en="Interviews and follow-up with families in community soup kitchens, for a loan fund. Fundraising in the 2022 Christmas campaign.">Entrevistas y acompañamiento a familias de ollas comunes para un fondo de préstamo. Recaudación en la campaña navideña 2022.</p></div></details>
+      <details class="q" name="soc"><summary><span class="when">2021</span>Female Changemakers · UNITE 2030</summary>
+        <div class="q-body"><p data-en="Youth delegate and team lead. Three months of training for women from 8 countries, in English. Moderator and panellist at the SDG Youth Summits.">Delegada juvenil y lideresa del equipo. Tres meses de capacitación a mujeres de 8 países, en inglés. Moderadora y panelista en las Cumbres Juveniles de los ODS.</p></div></details>
+      <details class="q" name="soc"><summary><span class="when">2021</span>Diversity Dialogue</summary>
+        <div class="q-body"><p data-en="Directed «Is it necessary to talk about peace in 'peaceful' times?»: four virtual sessions with Enseña Perú and the Liga Peruana de Debate Escolar.">Dirigí «¿Es necesario hablar de paz en tiempos 'pacíficos'?»: cuatro sesiones virtuales con Enseña Perú y la Liga Peruana de Debate Escolar.</p></div></details>
+      <details class="q" name="soc"><summary><span class="when">2014</span>Santa Rosa de Chontay aprende</summary>
+        <div class="q-body"><p data-en="Art and ecology workshops and six information totems about the Qhapaq Ñan, coordinated with the local government. Funded by Disney's Friends for Change / YSA.">Talleres de arte y ecología y seis tótems informativos sobre el Qhapaq Ñan, coordinados con el gobierno local. Financiado por Amigos por el Mundo de Disney / YSA.</p></div></details>
+    </div>
+
+    <a class="next" href="#humanidades" data-open="humanidades"><small data-en="Next">Siguiente</small><span data-en="02 Digital humanities →">02 Humanidades digitales →</span></a>
+  </div>
+</section>
+
+<!-- ============ VENTANA 02 ============ -->
+<section class="win" id="humanidades" aria-labelledby="h-humanidades" tabindex="-1">
+  <div class="wrap">
+    <a class="back" href="#inicio" data-close data-en="← Home">← Inicio</a>
+    <p class="kicker"><span class="num-k">02</span> <span data-en="Digital humanities">Humanidades digitales</span></p>
+    <h2 id="h-humanidades" data-en="Khipus, code and 3D">Khipus, código y 3D</h2>
+    <p class="sub" data-en="I model khipus with Python and Blender at Universidad del Pacífico.">Modelo khipus con Python y Blender en la Universidad del Pacífico.</p>
+
+    <article class="entry">
+      <div class="logos"><span class="logo" data-logo="up">Universidad del Pacífico</span><span class="logo" data-logo="mali">MALI</span><span class="logo" data-logo="radicati">Fundación Temple Radicati</span></div>
+      <h3 data-en="What I do in the project">Qué hago en el proyecto</h3>
+      <ul class="plainlist">
+        <li data-en="Read and code archaeological information into databases.">Leo y codifico información arqueológica en bases de datos.</li>
+        <li data-en="Write Python scripts that generate 3D models in Blender: 26 khipus.">Escribo scripts en Python que generan modelos 3D en Blender: 26 khipus.</li>
+        <li data-en="Taught a public workshop at Khipus Week.">Dicté un taller público en la Semana Khipus.</li>
+        <li data-en="Co-taught three sessions of the course «Research Workshop – Digital Khipus».">Co-dicté tres sesiones del curso «Taller de Investigación – Khipus Digitales».</li>
+      </ul>
+      <p class="links-row"><a class="lnk" href="https://khipus.up.edu.pe/" target="_blank" rel="noopener" data-en="Project website ↗">Web del proyecto ↗</a><a class="lnk" href="https://www.up.edu.pe/prensa/noticias/semana-khipus-dialogo-entre-ciencia-tecnologia-y-cultura-andina-en-conferencia-internacional" target="_blank" rel="noopener" data-en="Khipus Week news ↗">Nota sobre la Semana Khipus ↗</a></p>
+      <div class="ph-row"><figure class="opt zoom"><img data-src="img/fotos/up-clase.jpg" alt="Clase en la Pacífico"><figcaption data-en="Class at Universidad del Pacífico">Clase en la Pacífico</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/up-taller.jpg" alt="Semana Khipus"><figcaption data-en="Khipus Week">Semana Khipus</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/up-3d-1.jpg" alt="Modelo 3D"><figcaption data-en="3D model">Modelo 3D</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/up-3d-2.jpg" alt="Modelo 3D"><figcaption data-en="3D model">Modelo 3D</figcaption></figure></div>
+    </article>
+
+    <h3 class="h-block" data-en="A project khipu in 3D">Un khipu del proyecto en 3D</h3>
+    <div id="sketchfab"></div>
+
+    <h3 class="h-block" data-en="For the curious">Para curiosear</h3>
+    <div class="qs">
+      <details class="q curio" name="hum">
+        <summary><span data-en="How did I end up invited to the Khipus Project?">¿Cómo llegué a ser invitada al Proyecto Khipus?</span></summary>
+        <div class="q-body">
+          <p data-en="Because I knew 3D animation and I also knew how to code. Putting both together is a specific kind of animation: animating with code, with Python scripts inside Blender. That is what I do today in the project to generate the khipu models. 3D started as a curiosity and a hobby. Here are some things I made for fun.">Porque sabía animación 3D y también programar. Juntar ambas cosas es un tipo específico de animación: animar con código, con scripts de Python dentro de Blender. Eso es lo que hago hoy en el proyecto para generar los modelos de khipus. El 3D empezó como una curiosidad y un hobby. Aquí, algunas cosas que hice por gusto.</p>
+          <div class="ph-row"><figure class="opt zoom"><img data-src="img/3d-elefante.jpg" alt="Elefante low poly"><figcaption data-en="Low poly elephant">Elefante low poly</figcaption></figure><figure class="opt zoom"><img data-src="img/3d-taza.jpg" alt="Taza de Klein"><figcaption data-en="Klein mug">Taza de Klein</figcaption></figure><figure class="opt zoom"><img data-src="img/3d-nueva-1.jpg" alt="Modelo 3D"><figcaption data-en="3D model">Modelo 3D</figcaption></figure><figure class="opt zoom"><img data-src="img/3d-nueva-2.jpg" alt="Modelo 3D"><figcaption data-en="3D model">Modelo 3D</figcaption></figure></div>
+          <figure class="walk"><video src="img/caminata.mp4" poster="img/caminata.jpg" controls loop muted playsinline preload="metadata"></video><figcaption data-en="Walk cycle animated in Blender · press play">Caminata animada en Blender · dale play</figcaption></figure>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=Blender+Python+scripting+bpy' target='_blank' rel='noopener'>Blender Python scripting ↗</a> · <a class='lnk' href='https://www.google.com/search?q=low+poly+3D+modeling' target='_blank' rel='noopener'>low poly ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=Blender+Python+scripting+bpy" target="_blank" rel="noopener">Blender Python scripting ↗</a> · <a class="lnk" href="https://www.google.com/search?q=low+poly+3D+modeling" target="_blank" rel="noopener">low poly ↗</a></p>
+        </div>
+      </details>
+      <details class="q curio" name="hum">
+        <summary><span data-en="What is a khipu and how is it read?">¿Qué es un khipu y cómo se lee?</span></summary>
+        <div class="q-body">
+          <p data-en="A khipu is a record made of knotted cords, used in the Andes. In the numerical ones, base 10 works by position: hundreds on top, then tens, then units. Hundreds and tens use single knots; units use a long knot (one turn per unit) and a figure-eight knot for 1. A gap means zero. L. Leland Locke described this system in 1912.">Un khipu es un registro hecho de cordones anudados, usado en los Andes. En los numéricos, la base 10 funciona por posición: arriba las centenas, luego decenas y unidades. Centenas y decenas usan nudos simples; las unidades, un nudo largo (una vuelta por unidad) y un nudo en ocho para el 1. Un espacio vacío es cero. L. Leland Locke describió este sistema en 1912.</p>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=khipu+Locke+1912+sistema+decimal' target='_blank' rel='noopener'>khipu Locke 1912 ↗</a> · <a class='lnk' href='https://khipus.up.edu.pe/repositorio-modelos/' target='_blank' rel='noopener'>digital models ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=khipu+Locke+1912+sistema+decimal" target="_blank" rel="noopener">khipu Locke 1912 ↗</a> · <a class="lnk" href="https://khipus.up.edu.pe/repositorio-modelos/" target="_blank" rel="noopener">modelos digitales ↗</a></p>
+        </div>
+      </details>
+      <details class="q curio" name="hum">
+        <summary><span data-en="Want to tie a number?">¿Quieres anudar un número?</span></summary>
+        <div class="q-body">
+          <p class="sub" data-en="A game, not a project piece: my own numbers, tied. Drag to turn it, pick a cord, change its number and watch the knots.">Un juego, no una pieza del proyecto: mis números, anudados. Arrástralo para girar, elige un cordón, cambia su número y mira cómo se anuda.</p>
+          <div class="lab">
+            <div class="stage"><canvas id="k3d" aria-label="Khipu 3D que se puede girar"></canvas></div>
+            <div class="lab-side">
+              <div class="chips" id="k-cords"></div>
+              <label class="k-num"><span data-en="Number on this cord (0–999)">Número del cordón (0–999)</span><input id="k-input" type="number" min="0" max="999" inputmode="numeric"></label>
+              <p class="reveal" id="k-read" aria-live="polite"></p>
+              <p class="small" id="k-sum"></p>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+
+    <a class="next" href="#academia" data-open="academia"><small data-en="Next">Siguiente</small><span data-en="03 Academia →">03 Academia →</span></a>
+  </div>
+</section>
+
+<!-- ============ VENTANA 03 ============ -->
+<section class="win" id="academia" aria-labelledby="h-academia" tabindex="-1">
+  <div class="wrap">
+    <a class="back" href="#inicio" data-close data-en="← Home">← Inicio</a>
+    <p class="kicker"><span class="num-k">03</span> <span data-en="Academia">Academia</span></p>
+    <h2 id="h-academia" data-en="Conflict, memory and city">Conflicto, memoria y ciudad</h2>
+
+    <article class="entry thesis">
+      <div class="thesis-in">
+        <div>
+          <time data-en="Undergraduate thesis · PUCP · outstanding, unanimous">Tesis de licenciatura · PUCP · sobresaliente por unanimidad</time>
+          <h3>Después de rechazar el oro: El impacto de la memoria colectiva en el tejido cívico del caso de resistencia minera de Tambogrande</h3>
+          <p class="small" data-en="35 interviews in person, focus group, participant observation. Won the 2025 Extraordinary Research Support Fund.">35 entrevistas presenciales, grupo focal y observación participante. Ganó el Fondo Extraordinario de Apoyo a la Investigación 2025.</p>
+          <p class="links-row"><a class="lnk" href="https://tesis.pucp.edu.pe/items/2ebd0318-356f-4a55-a115-4c01d07470cd" target="_blank" rel="noopener" data-en="Full thesis ↗">Ir a la tesis completa ↗</a></p>
+          <div class="qs"><details class="q" id="abs"><summary><span data-en="Read the abstract">Leer el resumen</span></summary><div class="q-body" id="abstract"></div></details></div>
+        </div>
+        <figure><img src="img/hoy-estatua.jpg" alt="Daniela frente al monumento al campesino en Tambogrande" style="object-position:50% 30%"><figcaption data-en="Monument to the farmer, Tambogrande">Monumento al campesino, Tambogrande</figcaption></figure>
+      </div>
+    </article>
+
+    <h3 class="h-block" data-en="Research and editorial work">Investigación y trabajo editorial</h3>
+    <div class="entries">
+      <article class="entry hot"><time data-en="Now">Ahora</time><h4>SEPIA</h4>
+        <p data-en="Young researcher. Winner of the Young Researchers grant (Beca Jóvenes Investigadores) with a paper on local politics in Tambogrande.">Investigadora joven. Ganadora de la beca Jóvenes Investigadores con un paper sobre la política local en Tambogrande.</p></article>
+      <article class="entry hot"><time data-en="Now · Nov 2026 – Apr 2027">Ahora · nov 2026 – abr 2027</time><h4>York University – PUCP</h4>
+        <p data-en="Research Assistant in «ISDS and Human Rights Risks to Mining-Affected Communities»: investment arbitration and mining regulation in Peru. Desk research and support for interviews.">Research Assistant en «ISDS and Human Rights Risks to Mining-Affected Communities»: arbitraje de inversión y regulación minera en el Perú. Investigación documental y apoyo a entrevistas.</p></article>
+      <article class="entry"><time data-en="Job · 2023">Trabajo · 2023</time><h4>Wildlife Conservation Society</h4>
+        <p data-en="Qualitative research assistant in «Community Response to Conservation Crimes» (4 countries, USAID): monitoring plans, indicators and reports in Spanish and English.">Asistente de investigación cualitativa en «Community Response to Conservation Crimes» (4 países, USAID): planes de monitoreo, indicadores y reportes en español e inglés.</p></article>
+      <article class="entry"><time>2024 – 2025</time><h4 data-en="Book «100 years of barriadas»">Libro «100 años de barriadas»</h4>
+        <p data-en="Editorial management assistant. Faculty of Architecture, CONURB and CIAC.">Asistente de gestión editorial. Facultad de Arquitectura, CONURB y CIAC.</p></article>
+      <article class="entry"><time>2022 – 2024</time><h4 data-en="La Colmena journal">Revista La Colmena</h4>
+        <p data-en="Director and editor: about thirty students from five universities. First issue indexed in Latinrev and DOAJ.">Directora y editora: una treintena de estudiantes de cinco universidades. Primera edición indexada en Latinrev y DOAJ.</p>
+        <p class="links-row"><a class="lnk" href="https://revistas.pucp.edu.pe/index.php/lacolmena/issue/view/1895" target="_blank" rel="noopener" data-en="See issue 16 ↗">Ver el número 16 ↗</a><a class="lnk" href="https://www.youtube.com/watch?v=DU9PB-iDEfI" target="_blank" rel="noopener" data-en="Interview about the journal ↗">Entrevista sobre la revista ↗</a></p></article>
+    </div>
+
+    <h3 class="h-block" data-en="Publications and talks">Publicaciones y ponencias</h3>
+    <ul class="pubs" id="pubs"></ul>
+    <div class="ph-row"><figure class="opt zoom"><img data-src="img/fotos/ponencia.jpg" alt="Ponencia en la PUCP"><figcaption data-en="Talk at PUCP">Ponencia en la PUCP</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/seminario.jpg" alt="Seminario de Jóvenes Investigadores 2025"><figcaption data-en="Young Researchers Seminar 2025">Seminario de Jóvenes Investigadores 2025</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/coloquio-mesa.jpg" alt="Mesa de ponencias"><figcaption data-en="Panel">Mesa de ponencias</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/campo-ayacucho.jpg" alt="Equipo de campo en Ayacucho"><figcaption data-en="Ayacucho field team">Equipo de campo en Ayacucho</figcaption></figure></div>
+
+    <h3 class="h-block" data-en="For the curious">Para curiosear</h3>
+    <div class="qs">
+      <details class="q curio" name="acad">
+        <summary><span data-en="Why is Tambogrande a famous case?">¿Por qué Tambogrande es un caso famoso?</span></summary>
+        <div class="q-body">
+          <p data-en="In June 2002 the district of Tambogrande, in Piura, held a neighbourhood consultation on a gold and copper mining project, and the great majority voted no. The project did not go ahead. My thesis goes back twenty years later and asks what happened to civic life after that victory.">En junio de 2002, el distrito de Tambogrande, en Piura, hizo una consulta vecinal sobre un proyecto minero de oro y cobre, y la gran mayoría votó en contra. El proyecto no siguió. Mi tesis vuelve veinte años después y pregunta qué pasó con la vida cívica tras esa victoria.</p>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=Tambogrande+consulta+vecinal+2002' target='_blank' rel='noopener'>Tambogrande consulta vecinal 2002 ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=Tambogrande+consulta+vecinal+2002" target="_blank" rel="noopener">Tambogrande consulta vecinal 2002 ↗</a></p>
+        </div>
+      </details>
+      <details class="q curio" name="acad">
+        <summary><span data-en="What is mobile ethnography?">¿Qué es una etnografía móvil?</span></summary>
+        <div class="q-body">
+          <p data-en="A form of observation in which the researcher moves along with people instead of staying in one place. I used it in London in 2023, with a migrant woman working in a luxury store; the article came out in Anthropia (2024).">Una forma de observación en la que la investigadora se mueve junto a las personas, en vez de quedarse en un solo lugar. La usé en Londres en 2023, con una migrante en una tienda de lujo; el artículo salió en Anthropia (2024).</p>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=mobile+ethnography+method' target='_blank' rel='noopener'>mobile ethnography ↗</a> · <a class='lnk' href='https://revistas.pucp.edu.pe/index.php/anthropia/article/view/29567' target='_blank' rel='noopener'>my article ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=etnograf%C3%ADa+m%C3%B3vil+m%C3%A9todo" target="_blank" rel="noopener">etnografía móvil ↗</a> · <a class="lnk" href="https://revistas.pucp.edu.pe/index.php/anthropia/article/view/29567" target="_blank" rel="noopener">mi artículo ↗</a></p>
+        </div>
+      </details>
+      <details class="q curio" name="acad">
+        <summary><span data-en="What is photo elicitation?">¿Qué es la fotoelicitación?</span></summary>
+        <div class="q-body">
+          <p data-en="Using photos to trigger memories and conversation. In my thesis focus group, photos and a timeline helped rebuild two decades of the district.">Usar fotos para provocar recuerdos y conversación. En el grupo focal de mi tesis, fotos y una línea de tiempo ayudaron a reconstruir dos décadas del distrito.</p>
+          <p class="search" data-en="To look up: <a class='lnk' href='https://www.google.com/search?q=photo+elicitation+qualitative+research' target='_blank' rel='noopener'>photo elicitation ↗</a>">Para buscar: <a class="lnk" href="https://www.google.com/search?q=fotoelicitaci%C3%B3n+investigaci%C3%B3n+cualitativa" target="_blank" rel="noopener">fotoelicitación ↗</a></p>
+        </div>
+      </details>
+    </div>
+
+    <h3 class="h-block" data-en="How I do research">Cómo investigo</h3>
+    <p class="sub" data-en="Open a method: where I used it, with an example.">Abre un método: dónde lo apliqué, con un ejemplo.</p>
+    <div class="qs" id="methods"></div>
+
+    <h3 class="h-block" data-en="Education and activities">Formación y actividades</h3>
+    <ol class="edu">
+      <li><span class="when">2020 – 2025</span><div><b data-en="BA in Sociology · PUCP">Licenciatura en Sociología · PUCP</b><p data-en="First in the programme (Excellence Award), GPA 18.2/20, top 2% of the faculty.">Primer puesto de la carrera (Premio de la Excelencia), promedio 18.2, 2 % superior de la facultad.</p></div><span class="edu-ph opt zoom"><img data-src="img/linkedin/premio-1.jpg" alt="Premio a la Excelencia PUCP"></span></li>
+      <li><span class="when">2025 – 2026</span><div><b data-en="Diploma in Data Science for Social Sciences · QLAB">Diplomatura en Ciencia de Datos para Ciencias Sociales · QLAB</b><p data-en="240 hours: Python, R, SQL, applied econometrics, NLP and big data.">240 horas: Python, R, SQL, econometría aplicada, PLN y big data.</p><p class="small" data-en="Project: Peru's speeches at the UN, 1969–2024, with topic models (BERTopic, NMF).">Proyecto: los discursos del Perú ante la ONU, 1969–2024, con modelado de temas (BERTopic y NMF).</p></div><span class="edu-ph opt zoom"><img data-src="img/linkedin/qlab-1.jpg" alt="Diplomatura QLAB"></span></li>
+      <li><span class="when">2024</span><div><b data-en="Diploma: EU and Pacific Alliance · ICESI / PUCP">Diplomado Unión Europea y Alianza del Pacífico · ICESI / PUCP</b><p data-en="Regional integration. Scholarship from the EU, ICESI and PUCP.">Integración regional. Con beca de la Unión Europea, ICESI y PUCP.</p></div><span class="edu-ph opt zoom"><img data-src="img/fotos/icesi.jpg" alt="Diplomado ICESI"></span></li>
+      <li><span class="when">2023</span><div><b data-en="Exchange · University College London">Intercambio · University College London</b><p>Machine Reasoning and Expert Systems; Logic, Computation and Language Theory; Urban Sociology.</p><a class="lnk" href="https://www.youtube.com/watch?v=Xt3Zjxv0R4Q" target="_blank" rel="noopener" data-en="«Orgullo Sociales» video ↗">Video «Orgullo Sociales» ↗</a></div><span class="edu-ph opt zoom"><img data-src="img/fotos/ucl.jpg" alt="University College London" style="object-position:50% 72%"></span></li>
+      <li><span class="when">2026</span><div><b data-en="DAT4CCIÓN: Regional Datathon for Equality · UN Women">DAT4CCIÓN: Datatón Regional para la Igualdad · ONU Mujeres</b><p data-en="My team compared care data from Chile, Colombia and Mexico in a dashboard.">Mi equipo comparó datos de cuidados de Chile, Colombia y México en un dashboard.</p></div><span class="edu-ph opt zoom"><img data-src="img/fotos/dataton.jpg" alt="Certificado DAT4CCIÓN"></span></li>
+    </ol>
+    <p class="groups"><span data-en="Research groups (PUCP):">Grupos de investigación (PUCP):</span> <b>GIES</b> <span data-en="State and Society">Estado y Sociedad</span> · <b>CONURB</b> <span data-en="Urbanism, Governance and Social Housing">Urbanismo, Gobernanza y Vivienda Social</span></p>
+
+    <h3 class="h-block" data-en="Debate, seriously">Debate, en serio</h3>
+    <p class="sub" data-en="Since 2017: competing, chairing adjudication, giving workshops and writing material.">Desde 2017: competir, dirigir equipos de adjudicación, dar talleres y escribir material.</p>
+    <div class="qs" id="debate"></div>
+    <div class="ph-row"><figure class="opt zoom"><img data-src="img/fotos/cmude-medellin.jpg" alt="CMUDE Medellín 2024"><figcaption data-en="Medellín Worlds 2024">CMUDE Medellín 2024</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/uam.jpg" alt="Torneo UAM, Madrid"><figcaption data-en="UAM tournament, Madrid">Torneo UAM, Madrid</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/cambridge.jpg" alt="Cambridge IV"><figcaption data-en="Cambridge IV">Cambridge IV</figcaption></figure><figure class="opt zoom"><img data-src="img/fotos/debate-up.jpg" alt="Torneo Debate UP, Lima"><figcaption data-en="Debate UP tournament, Lima">Torneo Debate UP, Lima</figcaption></figure></div>
+
+    <a class="next" href="#inicio" data-close><small data-en="Back">Volver</small><span data-en="Home ↑">Inicio ↑</span></a>
+  </div>
+</section>
+
+<footer>© 2026 Daniela Martuccelli García · Lima, Perú</footer>
+<dialog id="zoom"><img alt=""><p></p><form method="dialog"><button class="x">✕</button></form></dialog>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/geo.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="tres.js"></script>
+</body>
+</html>
